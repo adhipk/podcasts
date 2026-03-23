@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<opml version="1.0">
+  <head>
+    <title>Pocket Casts Feeds</title>
+  </head>
+  <body>
+    <outline text="feeds">
+      <outline type="rss" text="Bedtime with Babish" xmlUrl="https://feeds.soundcloud.com/users/soundcloud:users:367423217/sounds.rss" />
+      <outline type="rss" text="Freakonomics Radio" xmlUrl="https://feeds.simplecast.com/Y8lFbOT4" />
+      <outline type="rss" text="Articles of Interest" xmlUrl="https://feed.articlesofinterest.club/" />
+      <outline type="rss" text="History of Everything" xmlUrl="https://rss.pdrl.fm/4655ec/feeds.megaphone.fm/ARML4849414777" />
+      <outline type="rss" text="Cautionary Tales with Tim Harford" xmlUrl="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/c0ae8c6e-22f0-4e9b-ac1c-ae390037ac53/7f5a4714-6b10-4ccf-a424-ae390037ac70/podcast.rss" />
+      <outline type="rss" text="The Recipe with Kenji and Deb" xmlUrl="https://rss.pdrl.fm/cd4580/feed.therecipepodcast.com/" />
+      <outline type="rss" text="Lex Fridman Podcast" xmlUrl="https://lexfridman.com/feed/podcast/" />
+      <outline type="rss" text="Revisionist History" xmlUrl="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/0e563f45-9d14-4ce8-8ef0-ae32006cd7e7/0d4cc74d-fff7-4b89-8818-ae32006cd7f0/podcast.rss" />
+      <outline type="rss" text="Ologies with Alie Ward" xmlUrl="https://feeds.simplecast.com/FO6kxYGj" />
+      <outline type="rss" text="Empire: World History" xmlUrl="https://feeds.megaphone.fm/empirepodcast" />
+      <outline type="rss" text="Hard Fork" xmlUrl="https://feeds.simplecast.com/l2i9YnTd" />
+      <outline type="rss" text="Science Vs" xmlUrl="https://feeds.megaphone.fm/sciencevs" />
+      <outline type="rss" text="LeVar Burton Reads" xmlUrl="https://feeds.simplecast.com/LDNgBXht" />
+      <outline type="rss" text="The Bugle" xmlUrl="https://feeds.acast.com/public/shows/5e7b777ba085cbe7192b0607" />
+      <outline type="rss" text="Omnibus" xmlUrl="https://audioboom.com/channels/5127257.rss" />
+      <outline type="rss" text="SubwayTakes with Kareem Rahma" xmlUrl="https://feeds.megaphone.fm/subway-takes" />
+      <outline type="rss" text="The Rest Is History" xmlUrl="https://feeds.megaphone.fm/GLT4787413333" />
+      <outline type="rss" text="Radiolab" xmlUrl="https://feeds.simplecast.com/EmVW7VGp" />
+      <outline type="rss" text="Simple Ken - Hosted by Kenny Sebastian" xmlUrl="https://rss.buzzsprout.com/869668.rss" />
+      <outline type="rss" text="From First Principles" xmlUrl="https://anchor.fm/s/107dc74b0/podcast/rss" />
+      <outline type="rss" text="Most Useful Podcast Ever" xmlUrl="https://feeds.megaphone.fm/mupe" />
+      <outline type="rss" text="Supercommunicators with Charles Duhigg" xmlUrl="https://feeds.acast.com/public/shows/69600ff511073a61bd6df180" />
+      <outline type="rss" text="Planet Money" xmlUrl="https://feeds.npr.org/510289/podcast.xml" />
+      <outline type="rss" text="Sleep With Me" xmlUrl="https://feed.sleepwithmepodcast.com/" />
+      <outline type="rss" text="History of the Decline and Fall of the Roman Empire Vol. II, The by Edward Gibbon (1737 - 1794)" xmlUrl="https://librivox.org/rss/887" />
+      <outline type="rss" text="Brothers Karamazov, The by Fyodor Dostoyevsky (1821 - 1881)" xmlUrl="https://librivox.org/rss/743" />
+      <outline type="rss" text="Dan Carlin's Hardcore History" xmlUrl="https://feeds.feedburner.com/dancarlin/history?format=xml" />
+      <outline type="rss" text="Crime and Punishment by Fyodor Dostoyevsky (1821 - 1881)" xmlUrl="https://librivox.org/rss/755" />
+      <outline type="rss" text="Hello Internet" xmlUrl="http://www.hellointernet.fm/podcast?format=rss" />
+      <outline type="rss" text="Science Vs" xmlUrl="https://www.abc.net.au/feeds/8604304/podcast.xml" />
+      <outline type="rss" text="Cortex" xmlUrl="https://www.relay.fm/cortex/feed" />
+      <outline type="rss" text="HealthyGamerGG" xmlUrl="https://feeds.megaphone.fm/NSR7100634184" />
+      <outline type="rss" text="Unexplainable" xmlUrl="https://feeds.megaphone.fm/VMP9331026707" />
+      <outline type="rss" text="The Quanta Podcast" xmlUrl="https://quantapodcast.quantamagazine.org/" />
+      <outline type="rss" text="The Attention Mechanism with Andrew Mayne" xmlUrl="https://attentionmechanismpodcast.com/rss" />
+      <outline type="rss" text="Wuthering Heights by Emily Brontë (1818 - 1848)" xmlUrl="https://librivox.org/rss/911" />
+      <outline type="rss" text="Meditations, The by Marcus Aurelius (121 - 180)" xmlUrl="https://librivox.org/rss/1095" />
+      <outline type="rss" text="Pod Save America" xmlUrl="https://audioboom.com/channels/5166624.rss" />
+      <outline type="rss" text="Fall of Civilizations Podcast" xmlUrl="https://anchor.fm/s/101adcf44/podcast/rss" />
+      <outline type="rss" text="Ideas of India" xmlUrl="https://ideasofindia.libsyn.com/rss" />
+      <outline type="rss" text="Common Sense with Dan Carlin" xmlUrl="https://feeds.feedburner.com/dancarlin/commonsense?format=xml" />
+      <outline type="rss" text="Articles of Interest Gear" xmlUrl="https://publicfeeds.net/f/187/gear/feed-rss.xml" />
+      <outline type="rss" text="Sleep With Me" xmlUrl="http://www.sleepwithmepodcast.com/feed/podcast" />
+      <outline type="rss" text="The Technical Difficulties" xmlUrl="https://www.techdif.co.uk/podcast/feed.xml" />
+      <outline type="rss" text="In Our Time: History" xmlUrl="https://podcasts.files.bbci.co.uk/p01dh5yg.rss" />
+      <outline type="rss" text="The Weekly Show with Jon Stewart" xmlUrl="https://feeds.megaphone.fm/BVLLC2163264914" />
+      <outline type="rss" text="The Brothers Karamazov by Fyodor Dostoyevsky" xmlUrl="http://www.loyalbooks.com/book/Brothers-Karamazov/feed" />
+      <outline type="rss" text="50 Things That Made the Modern Economy" xmlUrl="https://podcasts.files.bbci.co.uk/p04b1g3c.rss" />
+      <outline type="rss" text="Sean Carroll's Mindscape: Science, Society, Philosophy, Culture, Arts, and Ideas" xmlUrl="https://rss.libsyn.com/shows/604590/destinations/5264190.xml" />
+      <outline type="rss" text="Eons: Surviving Deep Time" xmlUrl="https://eonspodcast.pbs.org" />
+      <outline type="rss" text="History Impossible" xmlUrl="https://www.spreaker.com/show/5634566/episodes/feed" />
+      <outline type="rss" text="The Catcher In The Rye Audiobook" xmlUrl="https://anchor.fm/s/116580e0/podcast/rss" />
+      <outline type="rss" text="Norman Centuries | A Norman History Podcast by Lars Brownworth" xmlUrl="https://normancenturies.com/rss.xml" />
+      <outline type="rss" text="The Vergecast" xmlUrl="https://feeds.megaphone.fm/vergecast" />
+      <outline type="rss" text="Dan Carlin's Hardcore History: Addendum" xmlUrl="https://rss.libsyn.com/shows/109255/destinations/596146.xml" />
+      <outline type="rss" text="The History of Rome" xmlUrl="https://rss.libsyn.com/shows/17332/destinations/5627.xml" />
+      <outline type="rss" text="The Anthropocene Reviewed" xmlUrl="https://rss.art19.com/the-anthropocene-reviewed" />
+      <outline type="rss" text="Worldly" xmlUrl="https://feeds.megaphone.fm/worldly" />
+      <outline type="rss" text="Articles of Interest" xmlUrl="http://feeds.99percentinvisible.org/articlesofinterestpodcast" />
+      <outline type="rss" text="Stuff You Should Know" xmlUrl="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss" />
+      <outline type="rss" text="The Daily" xmlUrl="https://feeds.simplecast.com/Sl5CSM3S" />
+      <outline type="rss" text="Origin of Species by Means of Natural Selection, The by Charles Darwin (1809 - 1882)" xmlUrl="https://librivox.org/rss/615" />
+      <outline type="rss" text="The Gray Area with Sean Illing" xmlUrl="https://feeds.megaphone.fm/theezrakleinshow" />
+      <outline type="rss" text="The History of China" xmlUrl="https://rss.pdrl.fm/9b1303/feeds.megaphone.fm/ARML5229575461" />
+      <outline type="rss" text="This American Life" xmlUrl="http://feed.thisamericanlife.org/talpodcast" />
+      <outline type="rss" text="Pod Save the World" xmlUrl="https://audioboom.com/channels/5166626.rss" />
+      <outline type="rss" text="Tides of History" xmlUrl="https://rss.art19.com/tides-of-history" />
+      <outline type="rss" text="Galaxy Brain" xmlUrl="https://feeds.megaphone.fm/galaxybrain" />
+      <outline type="rss" text="99% Invisible" xmlUrl="https://feeds.simplecast.com/BqbsxVfO" />
+      <outline type="rss" text="Dear Hank &amp; John" xmlUrl="https://rss.art19.com/dear-hank-john" />
+      <outline type="rss" text="War and Peace by Leo Tolstoy" xmlUrl="http://www.loyalbooks.com/book/war-and-peace-book-01-by-leo-tolstoy/feed" />
+      <outline type="rss" text="Decoder with Nilay Patel" xmlUrl="https://feeds.megaphone.fm/recodedecode" />
+      <outline type="rss" text="The Rest Is Science" xmlUrl="https://feeds.megaphone.fm/GLT6907573392" />
+      <outline type="rss" text="Hidden Brain" xmlUrl="https://feeds.simplecast.com/kwWc0lhf" />
+      <outline type="rss" text="A Podcast Of Unnecessary Detail" xmlUrl="https://feeds.acast.com/public/shows/61deed94f2acc80013aab8aa" />
+      <outline type="rss" text="Notes from the Underground by DOSTOYEVSKY, Fyodor" xmlUrl="http://librivox.org/rss/220" />
+      <outline type="rss" text="The History of England" xmlUrl="https://feeds.acast.com/public/shows/9c4dc3cd-147f-442d-b0d3-033f45c2648c" />
+      <outline type="rss" text="Serial" xmlUrl="https://feeds.simplecast.com/xl36XBC2" />
+      <outline type="rss" text="Dwarkesh Podcast" xmlUrl="https://apple.dwarkesh-podcast.workers.dev/feed.rss" />
+      <outline type="rss" text="I Think You're Overthinking It" xmlUrl="https://feeds.megaphone.fm/QCD8618740501" />
+      <outline type="rss" text="Your Undivided Attention" xmlUrl="https://feeds.simplecast.com/rZ0cYk12" />
+      <outline type="rss" text="The History of Byzantium" xmlUrl="https://feeds.acast.com/public/shows/b53d3462-8bc8-46b5-875c-99d8b173ed52" />
+      <outline type="rss" text="The Duncan &amp; Coe History Show" xmlUrl="https://rss.libsyn.com/shows/553832/destinations/4782257.xml" />
+      <outline type="rss" text="How To Do Everything" xmlUrl="http://www.npr.org/rss/podcast.php?id=510303" />
+      <outline type="rss" text="The Economics of Everyday Things" xmlUrl="https://feeds.simplecast.com/ob9OSBIN" />
+      <outline type="rss" text="Slow Burn" xmlUrl="https://feeds.acast.com/public/shows/6965759d79fe7d554545528a" />
+      <outline type="rss" text="The Joy of Why" xmlUrl="http://joy.quantamagazine.org" />
+      <outline type="rss" text="Say Why To Drugs" xmlUrl="https://feeds.acast.com/public/shows/73352696-5a2a-4de4-9f49-e2f0f5833c8b" />
+      <outline type="rss" text="Huberman Lab" xmlUrl="https://feeds.megaphone.fm/hubermanlab" />
+      <outline type="rss" text="People I (Mostly) Admire" xmlUrl="https://feeds.simplecast.com/rP60Wf24" />
+      <outline type="rss" text="No Stupid Questions" xmlUrl="https://feeds.simplecast.com/dfh_verV" />
+      <outline type="rss" text="Myths and Legends" xmlUrl="https://audioboom.com/channels/5094626.rss" />
+      <outline type="rss" text="The Atlantic Interview" xmlUrl="https://feeds.megaphone.fm/theinterview" />
+      <outline type="rss" text="You're Wrong About" xmlUrl="https://rss.buzzsprout.com/1112270.rss" />
+      <outline type="rss" text="Invisibilia" xmlUrl="https://feeds.npr.org/510307/podcast.xml" />
+      <outline type="rss" text="The Ezra Klein Show" xmlUrl="https://feeds.simplecast.com/kEKXbjuJ" />
+      <outline type="rss" text="Safety Third" xmlUrl="https://feeds.redcircle.com/c6d2e869-22ae-4e68-b88e-e1957d070d3a" />
+      <outline type="rss" text="Gastropod" xmlUrl="https://feeds.megaphone.fm/VMP6255701211" />
+      <outline type="rss" text="The Count of Monte Cristo by Alexandre Dumas" xmlUrl="http://www.loyalbooks.com/book/the-count-of-monte-cristo-by-alexandre-dumas/feed" />
+      <outline type="rss" text="The Rest Is Politics: US" xmlUrl="https://feeds.megaphone.fm/GLT5336643697" />
+      <outline type="rss" text="Philosophize This!" xmlUrl="https://feeds.megaphone.fm/QCD6036500916" />
+      <outline type="rss" text="War and Peace, Book 01: 1805 by Leo Tolstoy (1828 - 1910)" xmlUrl="https://librivox.org/rss/722" />
+      <outline type="rss" text="Fictional" xmlUrl="https://rss.libsyn.com/shows/104269/destinations/557696.xml" />
+      <outline type="rss" text="StarTalk Radio" xmlUrl="https://feeds.simplecast.com/4T39_jAj" />
+      <outline type="rss" text="Walden by Henry David Thoreau" xmlUrl="http://www.loyalbooks.com/book/walden-by-henry-david-thoreau/feed" />
+      <outline type="rss" text="Reply All" xmlUrl="https://feeds.megaphone.fm/replyall" />
+      <outline type="rss" text="Crime and Punishment (Version 4 Dramatic Reading) by Fyodor Dostoyevsky (1821 - 1881)" xmlUrl="https://gist.githubusercontent.com/adhipk/e0be67c990b3385f742e0c1354f98a82/raw/0848e8e2ac8980b2a10d0c55f6bb4dd59437e69d/librivox_10008.rss" />
+      <outline type="rss" text="Behind the Bastards" xmlUrl="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/e5f91208-cc7e-4726-a312-ae280140ad11/d64f756d-6d5e-4fae-b24f-ae280140ad36/podcast.rss" />
+      <outline type="rss" text="The Checkup with Doctor Mike" xmlUrl="https://anchor.fm/s/efca9604/podcast/rss" />
+      <outline type="rss" text="The Headlines" xmlUrl="https://feeds.simplecast.com/ydACIPHO" />
+      <outline type="rss" text="Still Practicing: The Medlife Crisis Podcast" xmlUrl="https://feeds.acast.com/public/shows/medlifecrisis" />
+      <outline type="rss" text="Explain It to Me" xmlUrl="https://feeds.megaphone.fm/theweeds" />
+      <outline type="rss" text="The Great Gatsby - F. Scott Fitzgerald" xmlUrl="https://www.spreaker.com/show/5036604/episodes/feed" />
+      <outline type="rss" text="Life Kit" xmlUrl="https://feeds.npr.org/510338/podcast.xml" />
+      <outline type="rss" text="Crime and Punishment by Fyodor Dostoyevsky" xmlUrl="http://www.loyalbooks.com/book/crime-and-punishment-by-fyodor-dostoyevsky/feed" />
+      <outline type="rss" text="Everything is Alive" xmlUrl="https://feeds.feedburner.com/everythingisalive" />
+      <outline type="rss" text="12 Byzantine Rulers: The History of The Byzantine Empire" xmlUrl="https://12byzantinerulers.com/rss.xml" />
+      <outline type="rss" text="Freakonomics, M.D." xmlUrl="https://feeds.simplecast.com/Bx9_hnJH" />
+      <outline type="rss" text="The 3b1b podcast" xmlUrl="https://anchor.fm/s/636b4820/podcast/rss" />
+      <outline type="rss" text="The Seen and the Unseen - hosted by Amit Varma" xmlUrl="https://rss.libsyn.com/shows/91647/destinations/458496.xml" />
+      <outline type="rss" text="TED Radio Hour" xmlUrl="https://feeds.npr.org/510298/podcast.xml" />
+      <outline type="rss" text="Waveform: The MKBHD Podcast" xmlUrl="https://feeds.megaphone.fm/STU4418364045" />
+      <outline type="rss" text="History on Fire" xmlUrl="https://rss.introcast.io/1038514498/feeds.megaphone.fm/TPG8904827717" />
+      <outline type="rss" text="Today, Explained" xmlUrl="https://feeds.megaphone.fm/VMP5705694065" />
+      <outline type="rss" text="How About Tomorrow?" xmlUrl="https://feeds.transistor.fm/tomorrow" />
+      <outline type="rss" text="Revolutions" xmlUrl="https://rss.libsyn.com/shows/47475/destinations/159998.xml" />
+    </outline>
+  </body>
+</opml>
